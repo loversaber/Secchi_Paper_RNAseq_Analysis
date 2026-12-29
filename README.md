@@ -75,3 +75,7 @@ Details of the published analysis that the methods do not state, or state differ
 Nestorowa et al., *Blood* 2016 (data); Hamey & Göttgens, *Exp Hematol* 2019 (hscScore); Wilson et al., *Cell Stem Cell*
 2015 (MolO genes); MSigDB 2025.1.Mm (gene sets). The repopulation and platelet-bias signatures are cited in the
 supplemental methods of the paper.
+
+## Contact
+
+Questions about the code: lq2021cambridge@gmail.com
