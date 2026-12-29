@@ -1,0 +1,10 @@
+# large inputs, see data/README.md
+data/*
+!data/README.md
+*.h5ad
+*.pkl
+.ipynb_checkpoints/
+__pycache__/
+*.LOG
+Rplots.pdf
+results/hscscore_input.csv
